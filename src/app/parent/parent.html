@@ -1,0 +1,6 @@
+<div>
+  <textarea readonly [value]="textMessages.join('\n')"></textarea>
+  <button (click)="openModal()">Открыть форму</button>
+</div>
+
+<app-modal *ngIf="isModalOpen" (close)="closeModal()"></app-modal>

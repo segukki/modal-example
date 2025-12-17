@@ -1,0 +1,29 @@
+div {
+  margin: 20px; 
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px; 
+  border-radius: 5px;
+  background-color: #999999;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s;
+  display: block;
+}
+
+button:hover {
+  background-color: #999999;
+}
+
+textarea {
+  height: 150px;
+  padding: 10px;
+  margin-top: 15px; 
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 85%;
+  resize: none;
+}
